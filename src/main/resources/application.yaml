@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: garage
+  mongodb:
+    uri: mongodb://localhost:27017/garage_DB
